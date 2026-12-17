@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Restaurants & Dining | Grand Escape Kenya</title>
+  <meta name="description" content="Discover the finest restaurants, rooftop bars, and local dining experiences across Kenya.">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/app.js"></script>
+  <script defer src="js/search.js"></script>
+</head>
+<body>
+
+  <!-- Premium Header -->
+  <header class="header">
+    <a class="logo" href="/">GRAND <span>ESCAPE</span><small>KENYA</small></a>
+    <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+    </button>
+    <nav class="nav">
+      <a href="hotels.html">Stays</a>
+      <a href="restaurants.html" style="color: var(--gold);">Restaurants</a>
+      <a href="experiences.html">Experiences</a>
+      <a href="#partners">Become a partner</a>
+    </nav>
+    <div class="actions">
+      <select data-currency aria-label="Currency">
+        <option>KES</option><option>USD</option><option>GBP</option><option>EUR</option>
+      </select>
+      <a class="btn outline" href="login.html">Sign in</a>
+      <a class="btn" href="register.html">Join</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Header -->
+    <section class="page-header" data-animate>
+      <div class="page-header-copy">
+        <span class="eyebrow">DISCOVER LOCAL FLAVOUR</span>
+        <h1>Restaurants, bars &<br>memorable dining.</h1>
+        <p>From rooftop views in Nairobi to beachfront seafood in Diani — find your next great meal.</p>
+      </div>
+      
+      <form class="search page-search" id="search-form">
+        <label>Town or county
+          <input name="location" placeholder="Mombasa, Diani, Nairobi">
+        </label>
+        <label>Cuisine
+          <select name="category">
+            <option value="">All Cuisines</option>
+            <option value="kenyan">Kenyan & Swahili</option>
+            <option value="international">International</option>
+            <option value="seafood">Seafood</option>
+            <option value="asian">Asian Fusion</option>
+            <option value="cafe">Cafés & Bakeries</option>
+          </select>
+        </label>
+        <button class="btn" type="submit">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px;"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          Find restaurants
+        </button>
+      </form>
+    </section>
+
+    <!-- Filter Chips -->
+    <section class="filter-bar" data-animate>
+      <button class="filter-chip active">All Restaurants</button>
+      <button class="filter-chip">Fine Dining</button>
+      <button class="filter-chip">Rooftop Bars</button>
+      <button class="filter-chip">Beachfront</button>
+      <button class="filter-chip">Local Cuisine</button>
+      <button class="filter-chip">Cafés & Bakeries</button>
+      <button class="filter-chip">Family Friendly</button>
+    </section>
+
+    <!-- Listings Grid -->
+    <section class="section" style="padding-top: 20px;">
+      <div class="heading">
+        <div>
+          <h2 style="font-size: 28px; margin: 0;">Top-rated dining spots</h2>
+        </div>
+        <div class="sort-dropdown">
+          <label for="sort">Sort by:</label>
+          <select id="sort" style="border: none; font-weight: 600; color: var(--green); cursor: pointer; background: transparent;">
+            <option>Most Popular</option>
+            <option>Highest Rated</option>
+            <option>Price: Low to High</option>
+            <option>Price: High to Low</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="grid" id="listing-results">
+        
+        <!-- Card 1: Fine Dining -->
+        <article class="card">
+          <div class="card-image-wrap">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900" alt="Talia Restaurant Nairobi" loading="lazy">
+            <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+            <span class="card-badge">Top Rated</span>
+          </div>
+          <div class="card-body">
+            <small class="tag">FINE DINING</small>
+            <h3>Talia Restaurant</h3>
+            <p class="location">Westlands, Nairobi</p>
+            <div class="card-meta">
+              <span class="rating">★ 4.9 <span class="muted">(412 reviews)</span></span>
+              <span class="price-range" style="margin-left: auto;">$$$$</span>
+            </div>
+            <p style="color: var(--muted); font-size: 13px; margin-top: 8px;">Contemporary Kenyan cuisine with a modern twist.</p>
+          </div>
+        </article>
+
+        <!-- Card 2: Beachfront Seafood -->
+        <article class="card">
+          <div class="card-image-wrap">
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=900" alt="Beachfront seafood restaurant" loading="lazy">
+            <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+            <span class="card-badge">Best Seller</span>
+          </div>
+          <div class="card-body">
+            <small class="tag">SEAFOOD</small>
+            <h3>Alice Diani Beach Restaurant</h3>
+            <p class="location">Diani Beach, Kwale</p>
+            <div class="card-meta">
+              <span class="rating">★ 4.8 <span class="muted">(287 reviews)</span></span>
+              <span class="price-range" style="margin-left: auto;">$$$</span>
+            </div>
+            <p style="color: var(--muted); font-size: 13px; margin-top: 8px;">Fresh catch of the day with ocean views.</p>
+          </div>
+        </article>
+
+        <!-- Card 3: Rooftop Bar -->
+        <article class="card">
+          <div class="card-image-wrap">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900" alt="Rooftop bar Nairobi" loading="lazy">
+            <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+            <span class="card-badge">New</span>
+          </div>
+          <div class="card-body">
+            <small class="tag">ROOFTOP BAR</small>
+            <h3>360° Rooftop Lounge</h3>
+            <p class="location">Upper Hill, Nairobi</p>
+            <div class="card-meta">
+              <span class="rating">★ 4.7 <span class="muted">(156 reviews)</span></span>
+              <span class="price-range" style="margin-left: auto;">$$$</span>
+            </div>
+            <p style="color: var(--muted); font-size: 13px; margin-top: 8px;">Cocktails and city views at sunset.</p>
+          </div>
+        </article>
+
+        <!-- Card 4: Swahili Cuisine -->
+        <article class="card">
+          <div class="card-image-wrap">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=900" alt="Swahili restaurant Mombasa" loading="lazy">
+            <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+          </div>
+          <div class="card-body">
+            <small class="tag">SWAHILI CUISINE</small>
+            <h3>Jahazi Coffee House</h3>
+            <p class="location">Old Town, Mombasa</p>
+            <div class="card-meta">
+              <span class="rating">★ 4.9 <span class="muted">(523 reviews)</span></span>
+              <span class="price-range" style="margin-left: auto;">$$</span>
+            </div>
+            <p style="color: var(--muted); font-size: 13px; margin-top: 8px;">Authentic Swahili dishes in a heritage setting.</p>
+          </div>
+        </article>
+
+        <!-- Card 5: Farm-to-Table -->
+        <article class="card">
+          <div class="card-image-wrap">
+            <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=900" alt="Farm-to-table restaurant" loading="lazy">
+            <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+          </div>
+          <div class="card-body">
+            <small class="tag">FARM-TO-TABLE</small>
+            <h3>Naivasha Garden Bistro</h3>
+            <p class="location">Lake Naivasha, Nakuru</p>
+            <div class="card-meta">
+              <span class="rating">★ 4.6 <span class="muted">(98 reviews)</span></span>
+              <span class="price-range" style="margin-left: auto;">$$</span>
+            </div>
+            <p style="color: var(--muted); font-size: 13px; margin-top: 8px;">Organic ingredients from our own garden.</p>
+          </div>
+        </article>
+
+        <!-- Card 6: Café -->
+        <article class="card">
+          <div class="card-image-wrap">
+            <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=900" alt="Artisan coffee shop" loading="lazy">
+            <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+          </div>
+          <div class="card-body">
+            <small class="tag">CAFÉ & BAKERY</small>
+            <h3>Karen Coffee House</h3>
+            <p class="location">Karen, Nairobi</p>
+            <div class="card-meta">
+              <span class="rating">★ 4.8 <span class="muted">(341 reviews)</span></span>
+              <span class="price-range" style="margin-left: auto;">$$</span>
+            </div>
+            <p style="color: var(--muted); font-size: 13px; margin-top: 8px;">Artisan coffee and fresh pastries in a colonial setting.</p>
+          </div>
+        </article>
+
+      </div>
+      
+      <div style="text-align: center; margin-top: 50px;">
+        <button class="btn outline" style="padding: 14px 32px;">Load more restaurants</button>
+      </div>
+    </section>
+
+    <!-- Featured Cuisine Inspiration Section -->
+    <section class="section" style="background: var(--cream);" data-animate>
+      <div class="heading" style="justify-content: center; text-align: center; margin-bottom: 40px;">
+        <div>
+          <span class="eyebrow">A TASTE OF KENYA</span>
+          <h2>Explore cuisines by region</h2>
+        </div>
+      </div>
+      <div class="grid" style="grid-template-columns: repeat(3, 1fr); gap: 20px;">
+        <div style="position: relative; border-radius: 12px; overflow: hidden; height: 280px; cursor: pointer;">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600" alt="Coastal cuisine" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+          <div style="position: absolute; bottom: 0; left: 0; right: 0; padding: 25px; background: linear-gradient(transparent, rgba(0,0,0,0.8)); color: white;">
+            <h3 style="color: white; font-size: 22px; margin: 0;">Coastal Flavours</h3>
+            <p style="font-size: 13px; margin: 4px 0 0; opacity: 0.9;">Mombasa · Diani · Lamu</p>
+          </div>
+        </div>
+        <div style="position: relative; border-radius: 12px; overflow: hidden; height: 280px; cursor: pointer;">
+          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600" alt="Nairobi dining" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+          <div style="position: absolute; bottom: 0; left: 0; right: 0; padding: 25px; background: linear-gradient(transparent, rgba(0,0,0,0.8)); color: white;">
+            <h3 style="color: white; font-size: 22px; margin: 0;">Nairobi Nightlife</h3>
+            <p style="font-size: 13px; margin: 4px 0 0; opacity: 0.9;">Rooftops · Fine Dining · Bars</p>
+          </div>
+        </div>
+        <div style="position: relative; border-radius: 12px; overflow: hidden; height: 280px; cursor: pointer;">
+          <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=600" alt="Highland cuisine" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+          <div style="position: absolute; bottom: 0; left: 0; right: 0; padding: 25px; background: linear-gradient(transparent, rgba(0,0,0,0.8)); color: white;">
+            <h3 style="color: white; font-size: 22px; margin: 0;">Highland Harvest</h3>
+            <p style="font-size: 13px; margin: 4px 0 0; opacity: 0.9;">Naivasha · Nanyuki · Nakuru</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partner CTA for Restaurant Owners -->
+    <section class="partner" id="partners" data-animate>
+      <div class="partner-copy">
+        <span class="eyebrow">GROW WITH GRAND ESCAPE</span>
+        <h2>Own a restaurant or café?</h2>
+        <p>List your venue, showcase your menu, and welcome guests from around the world — all with zero booking commission.</p>
+        <a class="btn light" href="register.html?type=partner">Register a restaurant</a>
+      </div>
+      <aside class="partner-card">
+        <h3>One simple partner plan</h3>
+        <div class="pricing-item">
+          <p>One-time registration</p>
+          <strong>KES 3,000</strong>
+        </div>
+        <hr>
+        <div class="pricing-item">
+          <p>Monthly subscription</p>
+          <strong>KES 1,000 <span style="font-size: 14px; font-weight: 400;">/ month</span></strong>
+        </div>
+        <div class="pricing-badge">0% booking commission</div>
+      </aside>
+    </section>
+  </main>
+
+  <!-- Premium Footer -->
+  <footer class="footer">
+    <div class="footer-col">
+      <a class="logo" href="/" style="color: white;">GRAND <span>ESCAPE</span><small>KENYA</small></a>
+      <p>Discover Kenya, one great escape at a time.</p>
+    </div>
+    <div class="footer-col">
+      <b>Explore</b>
+      <a href="hotels.html">Stays</a>
+      <a href="restaurants.html">Restaurants</a>
+      <a href="experiences.html">Experiences</a>
+    </div>
+    <div class="footer-col">
+      <b>Partners</b>
+      <a href="register.html?type=partner">List your business</a>
+      <a href="login.html">Partner sign in</a>
+    </div>
+    <div class="footer-col">
+      <b>Help</b>
+      <a href="mailto:hello@grandescape.ke">Contact us</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+    </div>
+    <small class="copyright">© 2026 Grand Escape Kenya. All rights reserved.</small>
+  </footer>
+
+</body>
+</html>

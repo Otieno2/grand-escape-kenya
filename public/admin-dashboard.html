@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Grand Escape Kenya</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    
+    <aside class="sidebar">
+        <div class="brand">GRAND ESCAPE <span>KENYA</span></div>
+
+        <p class="sidebar-label">Administration</p>
+        <nav class="nav-links">
+            <a class="active" href="admin-dashboard.html">Dashboard</a>
+            <a href="#users">Manage Users</a>
+            <a href="#partners">Manage Partners</a>
+            <a href="#verification">Partner Verification</a>
+            <a href="#listings">Manage Listings</a>
+            <a href="#bookings">Manage Bookings</a>
+            <a href="#payments">Payments</a>
+        </nav>
+
+        <p class="sidebar-label">Account</p>
+        <nav class="nav-links">
+            <a href="#" class="logout-btn">Log Out</a>
+        </nav>
+    </aside>
+
+    
+    <main class="main-area">
+
+        <header class="topbar">
+            <div>
+                <button class="menu-toggle" aria-label="Open menu">☰</button>
+                <h2>Administration Dashboard</h2>
+            </div>
+
+            <div class="topbar-right">
+                <span data-user-name>Administrator</span>
+                <div class="user-avatar">A</div>
+            </div>
+        </header>
+
+        <div class="content">
+
+            
+            <section class="page-heading">
+                <h1>Administration Overview</h1>
+                <p>Manage the Grand Escape Kenya marketplace.</p>
+            </section>
+
+            
+            <section class="stats-grid">
+                <article class="stat-card">
+                    <p>Total Users</p>
+                    <h2>0</h2>
+                    <div class="stat-note">Registered accounts</div>
+                </article>
+
+                <article class="stat-card">
+                    <p>Registered Partners</p>
+                    <h2>0</h2>
+                    <div class="stat-note">Business accounts</div>
+                </article>
+
+                <article class="stat-card">
+                    <p>Pending Approvals</p>
+                    <h2>0</h2>
+                    <div class="stat-note">Awaiting verification</div>
+                </article>
+
+                <article class="stat-card">
+                    <p>Total Listings</p>
+                    <h2>0</h2>
+                    <div class="stat-note">Marketplace listings</div>
+                </article>
+            </section>
+
+        
+            <section class="panel" id="verification">
+                <div class="panel-heading">
+                    <div>
+                        <h2>Partner Verification Applications</h2>
+                        <p class="panel-description">
+                            Review business registration and owner documents.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Partner</th>
+                                <th>Business</th>
+                                <th>Business Type</th>
+                                <th>Application Date</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td colspan="6">
+                                    <div class="empty-state">
+                                        No verification applications are currently displayed.
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p class="panel-description">
+                    The backend must supply applications and securely control
+                    document access and approval decisions.
+                </p>
+            </section>
+
+        
+            <section class="panel" id="partners">
+                <div class="panel-heading">
+                    <div>
+                        <h2>Registered Partners</h2>
+                        <p class="panel-description">
+                            View and manage business partners.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Partner Name</th>
+                                <th>Business Name</th>
+                                <th>Location</th>
+                                <th>Verification</th>
+                                <th>Subscription</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td colspan="5">
+                                    <div class="empty-state">
+                                        Partner records will appear here.
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            
+            <section class="panel" id="users">
+                <div class="panel-heading">
+                    <div>
+                        <h2>Manage Users</h2>
+                        <p class="panel-description">
+                            Review customer and administrator accounts.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Full Name</th>
+                                <th>Email</th>
+                                <th>Account Type</th>
+                                <th>Account Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td colspan="4">
+                                    <div class="empty-state">
+                                        User records will appear here.
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            
+            <section class="panel" id="listings">
+                <div class="panel-heading">
+                    <div>
+                        <h2>Manage Listings</h2>
+                        <p class="panel-description">
+                            Monitor properties, restaurants and tours.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Listing</th>
+                                <th>Category</th>
+                                <th>Partner</th>
+                                <th>Location</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td colspan="5">
+                                    <div class="empty-state">
+                                        Marketplace listings will appear here.
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            
+            <section class="panel" id="bookings">
+                <div class="panel-heading">
+                    <div>
+                        <h2>Manage Bookings</h2>
+                        <p class="panel-description">
+                            Monitor reservations across the marketplace.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="empty-state">
+                    Booking records will appear here.
+                </div>
+            </section>
+
+            
+            <section class="panel" id="payments">
+                <div class="panel-heading">
+                    <div>
+                        <h2>Payments and Revenue</h2>
+                        <p class="panel-description">
+                            Monitor customer payments and partner subscriptions.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+                    <article class="stat-card">
+                        <p>Registration Fees</p>
+                        <h2>KES 0</h2>
+                    </article>
+
+                    <article class="stat-card">
+                        <p>Monthly Subscriptions</p>
+                        <h2>KES 0</h2>
+                    </article>
+
+                    <article class="stat-card">
+                        <p>Booking Payments</p>
+                        <h2>KES 0</h2>
+                    </article>
+
+                    <article class="stat-card">
+                        <p>Outstanding Payments</p>
+                        <h2>KES 0</h2>
+                    </article>
+                </div>
+
+                <p class="panel-description">
+                    These figures are placeholders until connected to verified
+                    payment records.
+                </p>
+            </section>
+
+        </div>
+
+        <footer class="dashboard-footer">
+            © <span data-current-year></span> Grand Escape Kenya. All rights reserved.
+        </footer>
+
+    </main>
+</div>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>

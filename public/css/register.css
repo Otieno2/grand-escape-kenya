@@ -1,0 +1,242 @@
+/* =========================================
+   1. AUTH LAYOUT & FORM CARD
+   ========================================= */
+
+.auth-page {
+  background-color: var(--cream);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-header {
+  background: transparent;
+  border-bottom: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.form-wrap {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 120px 20px 40px;
+}
+
+.form-card {
+  width: 100%;
+  max-width: 440px;
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(23, 62, 51, 0.08);
+  border: 1px solid var(--line);
+}
+
+.form-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.form-header h1 {
+  font-size: 28px;
+  margin: 8px 0 0;
+}
+
+
+/* =========================================
+   2. ACCOUNT TYPE TOGGLE
+   ========================================= */
+
+.account-type-toggle {
+  display: flex;
+  background: var(--cream);
+  padding: 4px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+
+.toggle-option {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+  transition: all 0.2s ease;
+}
+
+.toggle-option input {
+  display: none;
+}
+
+.toggle-option:has(input:checked) {
+  background: white;
+  color: var(--green);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================================
+   3. INPUTS & PASSWORD TOGGLE
+   ========================================= */
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: inherit;
+  transition: all 0.2s ease;
+  background: #fafafa;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: var(--gold);
+  background: white;
+  box-shadow: 0 0 0 3px rgba(195, 146, 85, 0.15);
+}
+
+.password-wrapper {
+  position: relative;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  opacity: 0.6;
+}
+
+.toggle-password:hover {
+  opacity: 1;
+}
+
+.input-hint {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 6px;
+  margin-bottom: 0;
+}
+
+
+/* =========================================
+   4. DIVIDER, MESSAGES & FOOTER
+   ========================================= */
+
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 24px 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1px solid var(--line);
+}
+
+.divider span {
+  padding: 0 12px;
+}
+
+.form-footer {
+  text-align: center;
+  margin-top: 24px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.form-message {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 12px;
+  min-height: 20px;
+}
+
+.form-message.error {
+  color: #e63946;
+}
+
+.form-message.success {
+  color: #16804b;
+}
+
+.auth-footer {
+  background: transparent;
+  color: var(--muted);
+  text-align: center;
+  padding: 40px 20px 20px;
+  font-size: 13px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px; 
+  margin-top: auto; 
+}
+
+.auth-footer p, 
+.auth-footer div {
+  margin: 0;
+  text-align: center;
+}
+
+.auth-footer a {
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.2s ease;
+  margin: 0 5px;
+}
+
+.auth-footer a:hover {
+  color: var(--green);
+  text-decoration: underline;
+}
+
+/* =========================================
+   5. RESPONSIVE DESIGN
+   ========================================= */
+
+@media (max-width: 560px) {
+  .form-card {
+    padding: 30px 20px;
+    box-shadow: none;
+    border: none;
+    background: transparent;
+  }
+
+  .form-wrap {
+    padding-top: 80px;
+  }
+}

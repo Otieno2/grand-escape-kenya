@@ -1,0 +1,312 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Partner Dashboard | Grand Escape Kenya</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="brand">GRAND ESCAPE <span>KENYA</span></div>
+
+        <p class="sidebar-label">Partner Menu</p>
+        <nav class="nav-links">
+            <a class="active" href="partner-dashboard.html">Dashboard</a>
+            <a href="#business">Business Profile</a>
+            <a href="#verification">Verification</a>
+            <a href="#listings">My Listings</a>
+            <a href="#bookings">Bookings</a>
+            <a href="#earnings">Earnings</a>
+            <a href="#subscription">Subscription</a>
+        </nav>
+
+        <p class="sidebar-label">Account</p>
+        <nav class="nav-links">
+            <a href="#" class="logout-btn">Log Out</a>
+        </nav>
+    </aside>
+
+    <!-- MAIN AREA -->
+    <main class="main-area">
+
+        <header class="topbar">
+            <div>
+                <button class="menu-toggle" aria-label="Open menu">☰</button>
+                <h2>Partner Dashboard</h2>
+            </div>
+
+            <div class="topbar-right">
+                <span data-user-name>Partner</span>
+                <div class="user-avatar">P</div>
+            </div>
+        </header>
+
+        <div class="content">
+
+            <!-- WELCOME -->
+            <section class="page-heading">
+                <h1>Welcome, <span data-user-name>Partner</span>!</h1>
+                <p>Manage your business and customer bookings.</p>
+            </section>
+
+            <!-- VERIFICATION NOTICE -->
+            <section class="panel">
+                <div class="panel-heading">
+                    <div>
+                        <h2>Partner Verification</h2>
+                        <p class="panel-description">
+                            Your business must be verified before listings can be published.
+                        </p>
+                    </div>
+                    <span class="status pending">Pending Verification</span>
+                </div>
+
+                <p>
+                    Submit your business documents and wait for the administration
+                    team to review your application. The status displayed here is
+                    a placeholder until connected to your account.
+                </p>
+
+                <a href="#verification" class="btn" style="margin-top:15px;">
+                    Complete Verification
+                </a>
+            </section>
+
+            <!-- SUMMARY -->
+            <section class="stats-grid">
+                <article class="stat-card">
+                    <p>Total Listings</p>
+                    <h2>0</h2>
+                    <div class="stat-note">Your business listings</div>
+                </article>
+
+                <article class="stat-card">
+                    <p>Bookings</p>
+                    <h2>0</h2>
+                    <div class="stat-note">Customer reservations</div>
+                </article>
+
+                <article class="stat-card">
+                    <p>Monthly Earnings</p>
+                    <h2>KES 0</h2>
+                    <div class="stat-note">Illustrative dashboard value</div>
+                </article>
+
+                <article class="stat-card">
+                    <p>Pending Requests</p>
+                    <h2>0</h2>
+                    <div class="stat-note">Awaiting your response</div>
+                </article>
+            </section>
+
+            <!-- BUSINESS PROFILE -->
+            <section class="panel" id="business">
+                <div class="panel-heading">
+                    <div>
+                        <h2>Business Profile</h2>
+                        <p class="panel-description">
+                            Provide information about your business.
+                        </p>
+                    </div>
+                </div>
+
+                <form id="business-profile-form">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="business-name">Business Name</label>
+                            <input id="business-name" name="businessName"
+                                   type="text" placeholder="Enter business name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="business-type">Business Type</label>
+                            <select id="business-type" name="businessType" required>
+                                <option value="">Select business type</option>
+                                <option value="accommodation">Accommodation</option>
+                                <option value="restaurant">Restaurant</option>
+                                <option value="tour">Safari and Tours</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="business-phone">Business Phone</label>
+                            <input id="business-phone" name="phone"
+                                   type="tel" placeholder="+254..." required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="business-location">Business Location</label>
+                            <input id="business-location" name="location"
+                                   type="text" placeholder="County, town or area" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="business-description">Business Description</label>
+                        <textarea id="business-description" name="description"
+                                  placeholder="Describe your business"></textarea>
+                    </div>
+
+                    <button class="btn" type="submit">Save Business Details</button>
+                </form>
+            </section>
+
+            <!-- VERIFICATION DOCUMENTS -->
+            <section class="panel" id="verification">
+                <div class="panel-heading">
+                    <div>
+                        <h2>Verification Documents</h2>
+                        <p class="panel-description">
+                            Prepare the documents required for business verification.
+                        </p>
+                    </div>
+                </div>
+
+                <form id="verification-form">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="owner-id">Owner Identification Document</label>
+                            <input id="owner-id" name="ownerId"
+                                   type="file" accept=".pdf,.jpg,.jpeg,.png" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="business-document">Business Registration Document</label>
+                            <input id="business-document" name="businessDocument"
+                                   type="file" accept=".pdf,.jpg,.jpeg,.png" required>
+                        </div>
+                    </div>
+
+                    <p class="panel-description">
+                        Document requirements and secure upload handling must be
+                        configured on the server before accepting real documents.
+                    </p>
+
+                    <button class="btn" type="submit" style="margin-top:15px;">
+                        Submit Documents
+                    </button>
+                </form>
+            </section>
+
+            <!-- LISTINGS -->
+            <section class="panel" id="listings">
+                <div class="panel-heading">
+                    <div>
+                        <h2>My Listings</h2>
+                        <p class="panel-description">
+                            Manage your accommodation, restaurant or tour listings.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Listing Name</th>
+                                <th>Category</th>
+                                <th>Location</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td colspan="4">
+                                    <div class="empty-state">
+                                        You have not added any listings yet.
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p class="panel-description">
+                    Listing creation and publishing will be enabled after the
+                    partner verification and listing APIs are implemented.
+                </p>
+            </section>
+
+            <!-- BOOKINGS -->
+            <section class="panel" id="bookings">
+                <div class="panel-heading">
+                    <div>
+                        <h2>Customer Bookings</h2>
+                        <p class="panel-description">
+                            Review customer booking requests.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="empty-state">
+                    No customer bookings are available yet.
+                </div>
+            </section>
+
+            <!-- EARNINGS -->
+            <section class="panel" id="earnings">
+                <div class="panel-heading">
+                    <div>
+                        <h2>Earnings</h2>
+                        <p class="panel-description">
+                            Track your booking income and payments.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="empty-state">
+                    Earnings will appear here once bookings and payment processing
+                    are connected.
+                </div>
+            </section>
+
+            <!-- SUBSCRIPTION -->
+            <section class="panel" id="subscription">
+                <div class="panel-heading">
+                    <div>
+                        <h2>Partner Subscription</h2>
+                    </div>
+                    <span class="status pending">Payment Integration Pending</span>
+                </div>
+
+                <div class="stats-grid">
+                    <article class="stat-card">
+                        <p>One-time Registration</p>
+                        <h2>KES 3,000</h2>
+                    </article>
+
+                    <article class="stat-card">
+                        <p>Monthly Subscription</p>
+                        <h2>KES 1,000</h2>
+                    </article>
+
+                    <article class="stat-card">
+                        <p>Booking Commission</p>
+                        <h2>0%</h2>
+                    </article>
+                </div>
+
+                <p class="panel-description">
+                    These are the planned partner fees. Payment collection and
+                    subscription status must be verified by the backend.
+                </p>
+            </section>
+
+        </div>
+
+        <footer class="dashboard-footer">
+            © <span data-current-year></span> Grand Escape Kenya. All rights reserved.
+        </footer>
+
+    </main>
+</div>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>

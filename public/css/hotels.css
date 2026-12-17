@@ -1,0 +1,130 @@
+/* =========================================
+   1. PAGE HEADER & SEARCH
+   ========================================= */
+
+.page-header {
+  background: var(--cream);
+  padding: 60px 7% 40px;
+  border-bottom: 1px solid var(--line);
+}
+
+.page-header-copy {
+  max-width: 700px;
+  margin-bottom: 10px;
+}
+
+.page-header h1 {
+  font-size: clamp(32px, 5vw, 48px);
+  margin: 10px 0;
+  color: var(--green);
+}
+
+.page-header p {
+  color: var(--muted);
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.page-search {
+  margin-top: 30px;
+  border: 1px solid var(--line);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+
+/* =========================================
+   2. FILTER BAR
+   ========================================= */
+
+.filter-bar {
+  padding: 20px 7%;
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.filter-bar::-webkit-scrollbar {
+  display: none;
+}
+
+.filter-chip {
+  padding: 10px 20px;
+  border-radius: 50px;
+  border: 1px solid var(--line);
+  background: white;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.filter-chip:hover {
+  border-color: var(--green);
+  color: var(--green);
+}
+
+.filter-chip.active {
+  background: var(--green);
+  color: white;
+  border-color: var(--green);
+}
+
+
+/* =========================================
+   3. HOTEL CARD META DATA
+   ========================================= */
+
+.card-meta {
+  display: flex;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.rating {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.rating .muted {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  margin-top: 12px;
+}
+
+.price-row b {
+  color: var(--green);
+  font-size: 18px;
+}
+
+.per-night {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 400;
+}
+
+
+/* =========================================
+   4. RESPONSIVE DESIGN
+   ========================================= */
+
+@media (max-width: 560px) {
+  .page-header {
+    padding: 40px 5% 30px;
+  }
+
+  .filter-bar {
+    padding: 15px 5%;
+  }
+}

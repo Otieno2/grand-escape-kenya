@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grand Escape Kenya | Stays, Dining & Experiences</title>
+  <meta name="description" content="Discover luxury stays, local restaurants, and extraordinary experiences across Kenya.">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/app.js"></script>
+  <script defer src="js/search.js"></script>
+</head>
+<body>
+
+  <!-- Header with Glassmorphism ready -->
+  <header class="header">
+    <a class="logo" href="/">GRAND <span>ESCAPE</span><small>KENYA</small></a>
+    <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+    </button>
+    <nav class="nav">
+      <a href="hotels.html">Stays</a>
+      <a href="restaurants.html">Restaurants</a>
+      <a href="experiences.html">Experiences</a>
+      <a href="#partners" style="color: var(--gold);">Become a partner</a>
+    </nav>
+    <div class="actions">
+      <select data-currency aria-label="Currency">
+        <option>KES</option><option>USD</option><option>GBP</option><option>EUR</option>
+      </select>
+      <a class="btn outline" href="login.html">Sign in</a>
+      <a class="btn" href="register.html">Join</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" data-animate>
+      <div class="hero-copy">
+        <span class="eyebrow">YOUR JOURNEY. YOUR KENYA.</span>
+        <h1>Find your place<br>in the <em>magic of Kenya.</em></h1>
+        <p>Beautiful stays, memorable dining, and extraordinary experiences, all in one place.</p>
+      </div>
+      <form class="search" id="search-form">
+        <label>Where to?
+          <input name="location" placeholder="Diani, Mombasa, Nairobi">
+        </label>
+        <label>Explore
+          <select name="category">
+            <option value="">Everything</option>
+            <option value="hotel">Hotels</option>
+            <option value="apartment">Apartments</option>
+            <option value="holiday_home">Holiday homes</option>
+            <option value="restaurant">Restaurants</option>
+            <option value="experience">Experiences</option>
+          </select>
+        </label>
+        <button class="btn" type="submit">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px;"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          Explore Kenya
+        </button>
+      </form>
+    </section>
+
+    <!-- Categories with Modern SVG Icons -->
+    <section class="categories" data-animate>
+      <a href="hotels.html">
+        <span class="icon-circle">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+        </span>
+        <b>Hotels</b>
+      </a>
+      <a href="hotels.html">
+        <span class="icon-circle">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20"></path><path d="M5 20v-8a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v8"></path><path d="M15 20v-8a2 2 0 0 1 2-2h2a２ ２ 0 0 1 ２２ v８"></path><path d="M２１２ h２０"></path></svg>
+        </span>
+        <b>Holiday Homes</b>
+      </a>
+      <a href="restaurants.html">
+        <span class="icon-circle">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="1" x2="6" y2="4"></line><line x1="10" y1="1" x2="10" y2="4"></line><line x1="14" y1="1" x2="14" y2="4"></line></svg>
+        </span>
+        <b>Restaurants</b>
+      </a>
+      <a href="experiences.html">
+        <span class="icon-circle">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg>
+        </span>
+        <b>Safaris</b>
+      </a>
+      <a href="experiences.html">
+        <span class="icon-circle">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+        </span>
+        <b>Experiences</b>
+      </a>
+    </section>
+
+    <!-- Stays Section -->
+    <section class="section" id="stays" data-animate>
+      <div class="heading">
+        <div>
+          <span class="eyebrow">STAY SOMEWHERE SPECIAL</span>
+          <h2>Explore stays</h2>
+          <p>Find a welcoming place for every kind of journey.</p>
+        </div>
+        <a href="hotels.html" class="link-arrow">View all stays →</a>
+      </div>
+      <div class="grid" id="listing-results">
+        <article class="card">
+          <div class="card-image-wrap">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=900" alt="Ocean View Resort pool" loading="lazy">
+            <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+          </div>
+          <div class="card-body">
+            <small class="tag">COASTAL ESCAPE</small>
+            <h3>Ocean View Resort</h3>
+            <p class="location">Diani Beach, Kwale</p>
+            <div class="price-row">
+              <b data-price="12000">KES 12,000</b>
+              <span class="per-night">/ night</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image-wrap">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900" alt="Coastal Luxury Apartment" loading="lazy">
+            <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+          </div>
+          <div class="card-body">
+            <small class="tag">HOLIDAY HOME</small>
+            <h3>Coastal Luxury Apartment</h3>
+            <p class="location">Nyali, Mombasa</p>
+            <div class="price-row">
+              <b data-price="8500">KES 8,500</b>
+              <span class="per-night">/ night</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image-wrap">
+            <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=900" alt="Safari Garden Hotel" loading="lazy">
+            <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+          </div>
+          <div class="card-body">
+            <small class="tag">CITY STAY</small>
+            <h3>Safari Garden Hotel</h3>
+            <p class="location">Nairobi, Nairobi</p>
+            <div class="price-row">
+              <b data-price="15000">KES 15,000</b>
+              <span class="per-night">/ night</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Feature Section -->
+    <section class="feature" data-animate>
+      <div class="feature-copy">
+        <span class="eyebrow">A TASTE OF KENYA</span>
+        <h2>Gather around<br>something delicious.</h2>
+        <p>Discover local favourites, rooftop bars, and special dining experiences curated for your palate.</p>
+        <a class="btn light" href="restaurants.html">Explore restaurants</a>
+      </div>
+      <div class="feature-image">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200" alt="Elegant restaurant interior in Kenya" loading="lazy">
+      </div>
+    </section>
+
+    <!-- Experiences Section -->
+    <section class="section" data-animate>
+      <div class="heading">
+        <div>
+          <span class="eyebrow">MAKE IT UNFORGETTABLE</span>
+          <h2>Experiences to remember</h2>
+        </div>
+        <a href="experiences.html" class="link-arrow">Discover experiences →</a>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=900" alt="Safari wildlife" loading="lazy">
+          <div class="card-body">
+            <h3>Wildlife & safari</h3>
+            <p>Explore Kenya's legendary wild places.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=900" alt="Ocean adventure" loading="lazy">
+          <div class="card-body">
+            <h3>Ocean adventures</h3>
+            <p>Enjoy the pristine Kenyan coast.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900" alt="Mountain landscape" loading="lazy">
+          <div class="card-body">
+            <h3>Outdoor escapes</h3>
+            <p>Explore breathtaking landscapes and culture.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Partner Section -->
+    <section class="partner" id="partners" data-animate>
+      <div class="partner-copy">
+        <span class="eyebrow">GROW WITH GRAND ESCAPE</span>
+        <h2>Your business belongs in the journey.</h2>
+        <p>List your hotel, apartment, restaurant, or tour business and reach travellers worldwide.</p>
+        <a class="btn light" href="register.html?type=partner">Become a partner</a>
+      </div>
+      <aside class="partner-card">
+        <h3>One simple partner plan</h3>
+        <div class="pricing-item">
+          <p>One-time registration</p>
+          <strong>KES 2,000</strong>
+        </div>
+        <hr>
+        <div class="pricing-item">
+          <p>Monthly subscription</p>
+          <strong>KES 1,000 <span style="font-size: 14px; font-weight: 400;">/ month</span></strong>
+        </div>
+        <div class="pricing-badge">0% booking commission</div>
+      </aside>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-col">
+      <a class="logo" href="/" style="color: white;">GRAND <span>ESCAPE</span><small>KENYA</small></a>
+      <p>Discover Kenya, one great escape at a time.</p>
+    </div>
+    <div class="footer-col">
+      <b>Explore</b>
+      <a href="hotels.html">Stays</a>
+      <a href="restaurants.html">Restaurants</a>
+      <a href="experiences.html">Experiences</a>
+    </div>
+    <div class="footer-col">
+      <b>Partners</b>
+      <a href="register.html?type=partner">List your business</a>
+      <a href="login.html">Partner sign in</a>
+    </div>
+    <div class="footer-col">
+      <b>Help</b>
+      <a href="mailto:hello@grandescape.ke">Contact us</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-of-service.html">Terms of Service</a>
+    </div>
+    <small class="copyright">© 2026 Grand Escape Kenya. All rights reserved.</small>
+  </footer>
+
+</body>
+</html>

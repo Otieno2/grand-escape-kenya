@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guest Dashboard | Grand Escape Kenya</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="brand">GRAND ESCAPE <span>KENYA</span></div>
+
+        <p class="sidebar-label">Guest Menu</p>
+        <nav class="nav-links">
+            <a class="active" href="guest-dashboard.html">Dashboard</a>
+            <a href="hotels.html">Explore Accommodation</a>
+            <a href="experiences.html">Explore Experiences</a>
+            <a href="restaurants.html">Restaurants</a>
+            <a href="#bookings">My Bookings</a>
+            <a href="#saved">Saved Properties</a>
+            <a href="#profile">My Profile</a>
+        </nav>
+
+        <p class="sidebar-label">Account</p>
+        <nav class="nav-links">
+            <a href="#" class="logout-btn">Log Out</a>
+        </nav>
+    </aside>
+
+    <!-- MAIN AREA -->
+    <main class="main-area">
+
+        <header class="topbar">
+            <div>
+                <button class="menu-toggle" aria-label="Open menu">☰</button>
+                <h2>Guest Dashboard</h2>
+            </div>
+
+            <div class="topbar-right">
+                <span data-user-name>Guest</span>
+                <div class="user-avatar">G</div>
+            </div>
+        </header>
+
+        <div class="content">
+
+            <!-- WELCOME -->
+            <section class="page-heading">
+                <h1>Welcome, <span data-user-name>Guest</span>!</h1>
+                <p>Manage your Kenya travel plans from one place.</p>
+            </section>
+
+            <!-- SUMMARY -->
+            <section class="stats-grid">
+                <article class="stat-card">
+                    <p>Total Bookings</p>
+                    <h2>0</h2>
+                    <div class="stat-note">Your booking history</div>
+                </article>
+
+                <article class="stat-card">
+                    <p>Upcoming Trips</p>
+                    <h2>0</h2>
+                    <div class="stat-note">Your future stays</div>
+                </article>
+
+                <article class="stat-card">
+                    <p>Saved Properties</p>
+                    <h2>0</h2>
+                    <div class="stat-note">Your favourites</div>
+                </article>
+
+                <article class="stat-card">
+                    <p>Pending Requests</p>
+                    <h2>0</h2>
+                    <div class="stat-note">Awaiting confirmation</div>
+                </article>
+            </section>
+
+            <!-- BOOKINGS -->
+            <section class="panel" id="bookings">
+                <div class="panel-heading">
+                    <div>
+                        <h2>My Recent Bookings</h2>
+                        <p class="panel-description">Review your accommodation and experience bookings.</p>
+                    </div>
+                    <a href="hotels.html" class="btn">Explore</a>
+                </div>
+
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Booking Reference</th>
+                                <th>Property / Experience</th>
+                                <th>Travel Date</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td colspan="5">
+                                    <div class="empty-state">
+                                        You have no bookings yet.
+                                        Start exploring Kenya to plan your trip.
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- SAVED PROPERTIES -->
+            <section class="panel" id="saved">
+                <div class="panel-heading">
+                    <div>
+                        <h2>Saved Properties</h2>
+                        <p class="panel-description">Properties you want to visit later.</p>
+                    </div>
+                    <a href="hotels.html" class="btn">Find Properties</a>
+                </div>
+
+                <div class="empty-state">
+                    You have not saved any properties yet.
+                </div>
+            </section>
+
+            <!-- PROFILE -->
+            <section class="panel" id="profile">
+                <div class="panel-heading">
+                    <div>
+                        <h2>My Profile</h2>
+                        <p class="panel-description">Your personal account information.</p>
+                    </div>
+                </div>
+
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" data-user-name value="" readonly>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" data-user-email value="" readonly>
+                    </div>
+                </div>
+
+                <p class="panel-description">
+                    Profile editing will be connected to your account API.
+                </p>
+            </section>
+
+        </div>
+
+        <footer class="dashboard-footer">
+            © <span data-current-year></span> Grand Escape Kenya. All rights reserved.
+        </footer>
+
+    </main>
+</div>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>
