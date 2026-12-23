@@ -11,7 +11,7 @@
 6. Visit http://localhost:3000.
 
 ## Agreed partner pricing
-- KES 2,000 one-time registration.
+- KES 3,000 one-time registration.
 - KES 1,000 monthly subscription.
 - 0% booking commission.
 
